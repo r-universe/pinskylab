@@ -1,0 +1,10 @@
+{
+  "id": 194112009,
+  "created_at": "2026-12-17T14:43:48.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["drmr", "pinskylab.r-universe.dev"]
+}
